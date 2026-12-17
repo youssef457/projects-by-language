@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+    <script src="test.js"></script>
+</head>
+ 
+<body>
+    <form action="Saisie.php" method="post">
+        <h2>La saisie des notes</h2>
+        <div>numéro de l'éleve :
+            <input type="text" name="numele" id="numele"></div>
+        <hr>
+        <table>
+            <tr>
+                <td align="center"> Matieres</td>
+                <td>Note du DC</td>
+                <td>Notte du DS</td>
+            </tr>
+            <tr>
+                <td align="center">
+                    <select id="mat" name="mat">
+                        <option>Choisir un matiere :</option>
+                        <option>Algorithmitique et Programmation</option>
+                        <option>Bases de données</option>
+                        <option>Technologies de linformation et de la Communication</option>
+                    </select>
+                </td>
+                <td><input type="text" id="dc" name="dc"></td>
+                <td><input type="text" id="ds" name="ds"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="reset" value="Annuler" id="btn"></td>
+                <td><input type="submit" value="Valider" onsubmit="return verif()" id="btn"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>

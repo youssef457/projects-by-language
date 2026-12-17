@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="controles.js"></script>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+<body>
+    <form action="Ajout.php" method="post">
+        <fieldset>
+            <legend>Ajout d'un pilote</legend>
+            <table>
+                <tr>
+                    <td><p>Matricule :</p></td>
+                    <td><input type="text" id="mat" name="mat"></td>
+                </tr>
+                <tr>
+                    <td><p>Nom :</p></td>
+                    <td><input type="text" id="nom" name="nom"></td>
+                </tr>
+                <tr>
+                    <td><p>Prénom :</p></td>
+                    <td><input type="text" id="pnom" name="pnom"></td>
+                </tr>
+                <tr>
+                    <td><p>Geure :</p></td>
+                    <td><input type="radio" id="r1" name="g">
+                        <input type="radio" id="r2" name="g"></td>
+                </tr>
+                <tr>
+                    <td><p>email :</p></td>
+                    <td><input type="text" id="mail" name="mail"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="reset" value="Annuler">
+                        <input type="submit" value="Ajout" onclick="return varif1()"></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>

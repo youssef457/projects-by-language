@@ -1,0 +1,19 @@
+nav {
+	background-color: #d9f0f5;
+	width: 100%;
+	height: 280px;
+	float: left;
+}
+section {
+	background-color: #eafafa;
+	width: 100%;
+	height: 480px;
+	float: left;
+}
+iframe {
+	width: 99%;
+	height: 470px;
+}
+input{
+	width: 33%;	
+}

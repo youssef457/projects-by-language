@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function ff(){
+            a=document.getElementById("a1").value
+            b=document.getElementById("cb1").selectedIndex
+            c=document.getElementById("cb2").selectedIndex
+            if (a.length!=8 || a.charAt(0)!="0" && a.charAt(0)!="1"){
+                alert("nein false")
+                return false
+            }
+            if(b==0){
+                alert("equipement")
+                return false
+            }
+            if(c==0){
+                alert("duree")
+                return false
+            }
+        
+        }
+    </script>
+</head>
+<body>
+    <form action="stat.php" method="post">
+    <table>
+
+        <center><tr><td>location d'un equipement</td></tr></center>
+        <tr><td>nein <input type="text" id="a1"></td></tr>
+        <tr><td>equipement <select name="" id="cb1">
+            <option value="">choisir un equipement</option>
+            <option value="">jet ski</option>
+            <option value="">parachute</option>
+            <option value="">pedalo individuel</option>
+            <option value="">pedalo double</option>
+        </select></td>
+    <td>duree <select name="" id="cb2">
+        <option value="">1</option>
+        <option value="">2</option>
+        <option value="">3</option>
+        <option value="">4</option>
+    </select></td></tr>
+    <tr><td></td><td><input type="reset" value="annuler"><input type="submit" onclick="return ff()" value="valider"></td></tr>
+    </table>
+</form>
+    
+</body>
+</html>

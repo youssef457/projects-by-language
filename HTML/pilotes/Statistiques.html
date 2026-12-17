@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="controles.js"></script>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+<body>
+    <form action="Statistiques.php" method="post">
+        <fieldset>
+            <legend>Statistiques</legend>
+            <p>Pilote :      
+                <select id="p" name="m">
+                    <option >Sélectionnez un pilote</option>
+                    <option value="BL68">Bellili Lamine</option>
+                    <option value="CN70">Chawachi Noura</option>
+                    <option value="KY75">Kefi Youssra</option>
+                </select>
+            </p>
+        <center><input type="submit" value="Editer" onclick="return verif2()"></center>
+        </fieldset>
+    </form>
+</body>
+</html>

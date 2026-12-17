@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link src="mesStyles.css">
+    <script src="controles.js"></script>
+</head>
+<body>
+    <fieldset>
+        <form action="ajout.php" method="post">
+           <center><h1>Proposition d'une offre</h1></center>
+            <table>
+                <tr>
+                    <td><p>Cin :</p></td>
+                    <td><input type="text" id="cin" name="cin"></td>
+                </tr>
+                <tr>
+                    <td><p>Nom :</p></td>
+                    <td><input type="text" id="nom" name="nom"></td>
+                </tr>
+                <tr>
+                    <td><p>Prénom :</p></td>
+                    <td><input type="text" id="pnom" name="pnom"></td>
+                </tr>
+                <tr>
+                    <td><p>tel :</p></td>
+                    <td><input type="text" id="tel" name="tel"></td>
+                </tr>
+                <tr>
+                    <td><p>Article :</p></td>
+                    <td><select id="a" name="a">
+                        <option>Sélectionner un article</option>
+                        <option value="120">Les gants du gardien Attouga</option>
+                        <option value="212">Voiture 202 Bh</option>
+                        <option value="36">Luth du Hedi Jouini</option>
+                        <option value="45">Manuscrit d'Abou el Kacem Echebbi</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td><p>prix :</p></td>
+                    <td><input type="text" id="prix" name="prix">(en DT)</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="reset" value="Annuler">
+                    <input type="submit" value="Valider" onclick="return Verif()"></td>
+                </tr>
+            </table>
+        </form>
+        
+
+        
+    </fieldset>
+</body>
+</html>

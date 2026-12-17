@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script language="javascript" src="tp9.js"></script>
+</head>
+<body>
+    <form name="f2">
+        <fieldset>
+        <legend> test </legend>
+        <table border="1">
+            <tr>
+                <td>Nom :</td>
+                <td><input type="text" id="nom"></td>
+            </tr>
+            <tr>
+                <td>Prenom :</td>
+                <td><input type="text" id="prenom"></td>
+            </tr>    
+            <tr>
+                <td>
+                    genre
+                </td>
+                <td>
+                    <select id="genre">
+                        <option value="a">Choisir....:</option>
+                        <option value="M">M</option>
+                        <option value="F">F</option>
+                    </select>
+                </td>
+            </tr>
+                <tr>
+                    <td><p><u>ex1:</u>les instructions suivant en python devienne<br>
+                    ecrire("entrer un entier")lire(N)</td>
+                    <td>
+                        <select id="ex1">
+                            <option value="a">Choisir....:</option>
+                            <option value="b">N=int(input("N="))</option>
+                            <option value="c">N=input(int("N="))</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><p><u>ex2:</u>soit le programme suivant<br>
+                    for i in range(1,5):<br>
+                    ---s=s+1<br>
+                    print(s)<br>
+                    le programme affiche</p></td>
+                    <td>
+                         <input type="checkbox" id="r1">15<br>
+                         <input type="checkbox" id="r2">10 
+                    </td>
+                </tr>
+                <tr>
+                    <td><p><u>ex3:</u>soit le programme suivant<br>
+                    for i in range(1,6):<br>
+                    ---s=s+1<br>
+                    print(s)<br>
+                    le programme affiche</p></td></td>
+                    <td>
+                         <input type="checkbox" id="r3">15<br>
+                         <input type="checkbox" id="r4">21 
+                    </td>
+                </tr>
+                
+            
+        
+           <TR> <TD>votre score est <input type="number"></TD><td><input type="submit" value="CALCULER"  onclick="return calcul2()">
+            <input type="reset" value="ANNULER"></td></TR>
+        </table>
+    </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,68 @@
+header {
+    background-color: #11abf33f;
+}
+
+nav {
+    background-color: #d9f0f5;
+    width: 30%;
+    height: 480px;
+    float: left;
+    text-align: center;
+}
+
+main {
+    background-color: #eafafa;
+    width: 70%;
+    height: 480px;
+    float: left;
+}
+
+h2 {
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+    display: inline-block;
+    width: 150px;
+    text-align: left;
+    font-weight: bold;
+    font-family: Monospace;
+    font-size: 14px;
+}
+
+legend {
+    font-family: Monospace;
+}
+
+input[type="text"] {
+    width: 150px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+#btn {
+    font-family: Bauhaus 93;
+    font-size: 12pt;
+    color: #FF0000;
+    border-style: ridge;
+    border-width: 3px;
+}
+
+a {
+    display: inline-block;
+    text-align: center;
+    width: 150px;
+    height: 30px;
+    background-color: rgba(34, 37, 40, 0.418);
+    border-radius: 10px;
+    font-size: large;
+    text-decoration: none;
+    padding: 15px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}

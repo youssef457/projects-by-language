@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <script src="controles.js"></script>
+</head>
+<body>
+<form action="inscription.php" method="post">
+    <fieldset>
+        <legend>Inscription d'un client:</legend>
+        <table>
+            <tr>
+                <td><p>Nom :</p></td>
+                <td><input type="text" id="nom" name="nom"></td>
+            </tr>
+            <tr>
+                <td><p>Prénom :</p></td>
+                <td><input type="text" id="prenom" name="prenom"></td>
+            </tr>
+            <tr>
+                <td><p>Tél :</p></td>
+                <td><input type="text" id="tel" name="tel"></td>
+            </tr>
+            <tr>
+                <td><p>Adresse :</p></td>
+                <td><textarea id="adresse" name="adresse"></textarea></td>
+            </tr>
+            <tr>
+                <td><p>Mot de passe :</p></td>
+                <td><input type="password" id="mdp" name="mdp"></td>
+            </tr>
+            <tr>
+                <td><p>Confirmation mot de passe :</p></td>
+                <td><input type="password" id="cmdp" name="cmdp"></td>
+            </tr>
+            <tr>
+                <td><input type="reset" value="Annuler"></td>
+                <td><input type="submit" value="Inscrire" onclick="return verif1()"></td>
+            </tr>
+        </table>
+    </fieldset>
+</form>
+</body>
+</html>

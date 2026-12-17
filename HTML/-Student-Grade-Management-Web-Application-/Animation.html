@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        body {
+            background-color: #d9f0f5;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-size: 18px;
+            color: #660033;
+            text-align: center;
+            padding-top: 10px;
+        }
+        #anim {
+            line-height: 1.2;
+        }
+    </style>
+</head>
+<body>
+    <div id="anim"></div>
+    <script>
+        var texte = "Bulletin de notes";
+        var i = 0;
+        var zone = document.getElementById("anim");
+        function afficherLettre() {
+            if (i < texte.length) {
+                var ch = texte.charAt(i);
+                zone.innerHTML += (ch === " " ? "&nbsp;" : ch) + "<br>";
+                i++;
+                setTimeout(afficherLettre, 200);
+            } else {
+                setTimeout(function() {
+                    zone.innerHTML = "";
+                    i = 0;
+                    afficherLettre();
+                }, 1500);
+            }
+        }
+        afficherLettre();
+    </script>
+</body>
+</html>

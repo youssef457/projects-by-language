@@ -1,0 +1,15 @@
+label{
+    display: inline-block;
+    width: 100px;
+    text-align: left;
+	font-weight: bold;
+	font-family:Monospace ;
+	font-size: 14px;
+}
+input{
+    width: 200px;
+    margin-top: 10px;
+}
+legend{
+    font-family:Monospace ;
+}

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Youssef Mtiri – Informatikstudent</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f3f6f5;
+      --fg: #10262b;
+      --mut: #51686d;
+      --line: #cbd8d6;
+      --hero: #0d3b43;
+      --on: #f3f6f5;
+      --acc: #ffc845;
+      --link: #0b6570;
+      color-scheme: light;
+      box-sizing: border-box;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1a1e;
+        --fg: #e6efee;
+        --mut: #9bb1b5;
+        --line: #25393f;
+        --hero: #10343b;
+        --link: #6fd0d9;
+        color-scheme: dark;
+      }
+    }
+
+    * {
+      box-sizing: inherit;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 17px/1.6 "Source Sans 3", system-ui, sans-serif;
+    }
+
+    header {
+      background: var(--hero);
+      color: var(--on);
+      padding: calc(56px + env(safe-area-inset-top, 0px)) 20px 48px;
+    }
+
+    .in {
+      max-width: 820px;
+      margin: auto;
+    }
+
+    .top {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid var(--acc);
+      object-fit: cover;
+    }
+
+    h1 {
+      font: 700 clamp(2.4rem, 8vw, 4.2rem)/1.05 "Bricolage Grotesque", system-ui, sans-serif;
+      margin: 0;
+    }
+
+    header p {
+      max-width: 60ch;
+      font-size: 1.1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 6px;
+      border: 2px solid var(--acc);
+      color: var(--on);
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 10px 8px 0;
+    }
+
+    .btn.main {
+      background: var(--acc);
+      color: #10262b;
+    }
+
+    main {
+      max-width: 820px;
+      margin: auto;
+      padding: 16px 20px;
+    }
+
+    h2 {
+      font: 700 1.8rem "Bricolage Grotesque", system-ui, sans-serif;
+      margin: 48px 0 8px;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    a {
+      color: var(--link);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--acc);
+      outline-offset: 3px;
+    }
+
+    article {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 16px;
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    article p {
+      margin: 0;
+    }
+
+    .d,
+    .w {
+      color: var(--mut);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 8px 0 20px;
+    }
+
+    li {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 4px 12px;
+    }
+
+    footer {
+      max-width: 820px;
+      margin: auto;
+      padding: 32px 20px calc(40px + env(safe-area-inset-bottom, 0px));
+      color: var(--mut);
+    }
+
+    @media (max-width: 560px) {
+      article {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="in">
+      <div class="top">
+        <img
+          src="profil.jpg"
+          onerror="this.onerror=null; this.src='profil.jpeg';"
+          alt="Porträt von Youssef Mtiri"
+        >
+        <div>
+          <h1>Youssef Mtiri</h1>
+          <div>Informatikstudent an der TU Dortmund</div>
+        </div>
+      </div>
+      <p>Ich interessiere mich besonders für Cybersecurity und Data Science und möchte praktische Erfahrung in der IT und Datenanalyse sammeln, zum Beispiel als Werkstudent.</p>
+      <a class="btn main" href="https://github.com/youssef457" target="_blank" rel="noopener">Mein GitHub</a>
+      <a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=mtiriyoussef53@gmail.com&su=Anfrage%20%C3%BCber%20deine%20Webseite&body=Hallo%20Youssef%2C%0A%0Aich%20habe%20deine%20Webseite%20gesehen%20und%20m%C3%B6chte%20gerne%20Kontakt%20aufnehmen.">E-Mail schreiben</a>
+      <a class="btn" href="https://wa.me/4915511063059?text=Hallo%20Youssef%2C%20ich%20habe%20deine%20Webseite%20gesehen%20und%20m%C3%B6chte%20gerne%20Kontakt%20aufnehmen." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <h2>Projekte</h2>
+
+    <article>
+      <p class="d">Java</p>
+      <div>
+        <h3><a href="https://github.com/youssef457/a1-wortschatz-trainer">A1-Wortschatztrainer</a></h3>
+        <p>Vokabelquiz für die Konsole zum Deutschlernen: zufällige Wörter ohne Wiederholung, wählbare Rundenlänge, mehrere richtige Antworten und Live-Punktestand.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="d">Java, Swing</p>
+      <div>
+        <h3><a href="https://github.com/youssef457/Java-Swing-Calculator">Taschenrechner</a></h3>
+        <p>Desktop-Rechner mit grafischer Oberfläche: Grundrechenarten, Wurzel, Prozent, Vorzeichenwechsel und Fehlermeldungen bei ungültigen Eingaben.</p>
+      </div>
+    </article>
+
+    <h2>Kenntnisse</h2>
+
+    <h3>Programmieren</h3>
+    <ul>
+      <li>Python</li>
+      <li>C</li>
+      <li>Java</li>
+      <li>HTML/CSS</li>
+      <li>SQL</li>
+    </ul>
+
+    <h3>Grundlagen</h3>
+    <ul>
+      <li>Algorithmen und Datenstrukturen</li>
+      <li>Datenbanken</li>
+    </ul>
+
+    <h3>Systeme und Tools</h3>
+    <ul>
+      <li>Linux</li>
+      <li>Windows</li>
+      <li>MS Office</li>
+    </ul>
+
+    <h3>Sprachen</h3>
+    <ul>
+      <li>Arabisch (Muttersprache)</li>
+      <li>Deutsch (telc C1 Hochschule, 2026)</li>
+      <li>Englisch</li>
+      <li>Französisch</li>
+    </ul>
+
+    <h2>Ausbildung</h2>
+
+    <article>
+      <p class="d">Seit Okt. 2026</p>
+      <div>
+        <h3>Informatik</h3>
+        <p class="w">TU Dortmund</p>
+        <p>1. Fachsemester im Wintersemester 2026/27.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="d">2024 – 2025</p>
+      <div>
+        <h3>Erstes Studienjahr Informatik</h3>
+        <p class="w">Monastir, Tunesien</p>
+        <p>Studium an der Fakultät für Informatik.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="d">2023 – 2024</p>
+      <div>
+        <h3>Abitur, Fachrichtung Informatik</h3>
+        <p class="w">Lycée Jeunes Filles, Kairouan</p>
+        <p>Sekundarschulabschluss.</p>
+      </div>
+    </article>
+
+    <h2>Berufserfahrung</h2>
+
+    <article>
+      <p class="d">Sept. – Okt. 2026</p>
+      <div>
+        <h3>Lager- und Logistikmitarbeiter</h3>
+        <p class="w">Arvato, Lage</p>
+        <p>Tätigkeit im Lagerbereich.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="d">Aug. 2025 – Apr. 2026</p>
+      <div>
+        <h3>Lagerarbeiter</h3>
+        <p class="w">Amazon</p>
+        <p>Kommissionierung, Verpackung, Warenkontrolle und Arbeiten mit Scannern.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="d">Sept. 2024 – Juli 2025</p>
+      <div>
+        <h3>Lieferfahrer</h3>
+        <p class="w">Intelcom, Montréal</p>
+        <p>Paketzustellung und Routenplanung, zuverlässig unter Zeitdruck.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="d">Mai – Sept. 2024</p>
+      <div>
+        <h3>Restaurantmitarbeiter</h3>
+        <p class="w">Montréal</p>
+        <p>Kundenservice, Speisenvorbereitung und Teamarbeit.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="d">Mai – Aug. 2023</p>
+      <div>
+        <h3>Restaurantmitarbeiter</h3>
+        <p class="w">Restaurant</p>
+        <p>Service und Küche.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="d">Mai – Juni 2022</p>
+      <div>
+        <h3>Mitarbeiter in einer Buchhandlung</h3>
+        <p class="w">Buchhandlung</p>
+        <p>Organisation und Verkauf.</p>
+      </div>
+    </article>
+
+    <h2>Außerdem</h2>
+    <p>In meiner Freizeit: Fitness, Karate, Fußball und Schwimmen.</p>
+  </main>
+
+  <footer>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mtiriyoussef53@gmail.com" target="_blank" rel="noopener">mtiriyoussef53@gmail.com</a><br>    
+<a href="https://github.com/youssef457" target="_blank">github.com/youssef457</a>
+  </footer>
+
+</body>
+</html>

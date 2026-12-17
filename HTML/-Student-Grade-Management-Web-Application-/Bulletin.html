@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+    <script src="test.js"></script>
+</head>
+
+<body>
+    <form method="post" action="Bulletin.php">
+        <h2>Bulletin des notes</h2>
+        <div>numéro de l'éleve :
+            <input type="text" name="numele" id="numele"></div><br>
+        <input type="reset" value="Annuler" id="btn">
+        <input type="submit" value="Afficher" onsubmit="return verif2()" id="btn">
+    </form>
+</body>
+
+</html>

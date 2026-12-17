@@ -1,0 +1,97 @@
+header {
+    background-color: #11abf33f;
+}
+
+nav {
+    background-color: #d9f0f5;
+    width: 20%;
+    height: 480px;
+    float: left;
+    text-align: center;
+} 
+
+main {
+    background-color: #eafafa;
+    width: 80%;
+    height: 480px;
+    float: left;
+}
+
+h2 {
+    text-align: center;
+}
+
+select {
+    font-family: Arial Black;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 400px;
+    color: #660033;
+    font-weight: bold;
+}
+
+#num {
+    width: 200px;
+    margin-top: 10px;
+    background-color: yellow;
+    font-size: 14px;
+}
+
+input[type="text"] {
+    width: 100px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: yellow;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#td1 {
+    width: 50%;
+    text-align: center;
+}
+
+#td2 {
+    width: 25%;
+    text-align: center;
+}
+
+#td3 {
+    width: 25%;
+    text-align: center;
+}
+
+#btn {
+    font-family: Bauhaus 93;
+    font-size: 12pt;
+    color: #FF0000;
+    border-style: ridge;
+    border-width: 3px;
+}
+
+a {
+    display: inline-block;
+    text-align: center;
+    width: 150px;
+    height: 30px;
+    background-color: rgba(34, 37, 40, 0.418);
+    border-radius: 10px;
+    font-size: large;
+    text-decoration: none;
+    padding: 15px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: inline-block;
+    width: 200px;
+    text-align: left;
+    font-weight: bold;
+    font-family: Monospace;
+    font-size: 14px;
+}

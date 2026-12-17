@@ -1,0 +1,5 @@
+***Le Resultat de vote***
+Favorable 1
+Defavorable 1
+Neutre 2
+resultat: Refusée

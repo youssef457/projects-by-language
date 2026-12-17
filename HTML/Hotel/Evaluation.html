@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+    <script src="Controle.js"></script>
+</head>
+
+<body onload="GenererCaptche()">
+    <form method="post" action="evaluation.php" onsubmit="return verif()">
+        <table>
+            <tr>
+                <td>
+                    <p>Hotel</p>
+                </td>
+                <td>
+                    <select name="id" id="hotel">
+                        <option>--Choisir un hotel--</option>
+                        <option value="10">5 STARS</option>
+                        <option value="20">GLOBE</option>
+                        <option value="30">THE SUN</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>Acceuil</p>
+                </td>
+                <td>
+                    <input type="radio" id="r1" name="r1" value="3">Tres satisfaisant <input type="radio" id="r2" name="r1" value="2">satisfaisant <input type="radio" id="r3" name="r1" value="1">Peu satisfaisant
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>Restauration</p>
+                </td>
+                <td>
+                    <input type="radio" id="r4" name="r2" value="3">Tres satisfaisant <input type="radio" id="r5" name="r2" value="2">satisfaisant <input type="radio" id="r6" name="r2" value="1">Peu satisfaisant
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>Extra</p>
+                </td>
+                <td>
+                    <input type="checkbox" id="cb1" name="cb1" value="4">Piscine couverte<br>
+                    <input type="checkbox" id="cb2" name="cb2" value="2">Piscine privée<br>
+                    <input type="checkbox" id="cb3" name="cb3" value="1">Couverture WiFi<br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+
+                </td>
+                <td>
+                    <div>
+                        <B>Captcha</B><input type="text" id="cap"><input type="button" class="btn" value="Actualiser" onclick="GenererCaptche()"><br>
+                        <i>Combien de lettres dans la zone Captche?</i><br>
+                        <B>Réponse</B><input type="text" id="rep"></div><br>
+                    <br>
+                    <center><input type="reset" value="Annuler" class="btn">
+                        <input type="submit" value="Valider" class="btn"></center>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>

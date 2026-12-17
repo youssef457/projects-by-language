@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+
+<body>
+    <form action="Choix.php" method="post" onblur="return verif3()">
+        <h2>Changement de la ville</h2>
+        <table>
+            <tr>
+                <td>Ncin :</td>
+                <td><input type="text" id="ncin" name="ncin" onblur="verif3()"></td>
+            </tr>
+            <tr>
+                <td>Référence :</td>
+                <td><input type="text" id="ref" name="ref" onblur="verif3()"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="reset" value="Annuler">
+                    <input type="submit" value="Valider"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>

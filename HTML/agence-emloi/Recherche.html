@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+
+<body>
+    <form action="Lister.php" method="post" onblur="return verif2()">
+        <h2>Changement de la ville</h2>
+        <table>
+            <tr>
+                <td>Domain :</td>
+                <td><input type="text" id="dom" name="dom" onblur="verif2()"></td>
+            </tr>
+            <tr>
+                <td>Ville :</td>
+                <td><input type="text" id="ville" name="ville" onblur="verif2()"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="reset" value="Annuler">
+                    <input type="submit" value="Valider"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+
+nav{
+    background-color: blueviolet;
+    width: 60%;
+    height: 300px;
+    float: left;
+}
+section{
+    background-color: chartreuse;
+    width: 40%;
+    height: 260px;
+    float: left;
+}
+article{
+    width: 100%;
+    background-color: cornflowerblue;
+    height: 200px;
+}
+iframe{
+    width: 100%;
+}

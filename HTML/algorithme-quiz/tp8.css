@@ -1,0 +1,10 @@
+nav,iframe{
+    width: 30%;
+    height: 600px;
+    float: left;
+}
+section,iframe{
+    width: 70%;
+    height: 600px;
+    float: left;
+}

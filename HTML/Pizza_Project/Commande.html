@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<form>
+    <fieldset>
+        <legend>Command de pizzas:</legend>
+        <table>
+            <tr>
+                <td><p>Type de pizza :</p></td>
+                <td>
+                    <select name="p" id="p">
+                        <option>Choisir une Pizza</option>
+                        <option id="Fmr">Fruits de mer</option>
+                        <option id="Mgh">Margherita</option>
+                        <option id="Nap">Napolitaine</option>
+                        <option id="Nep">Neptune</option>
+                        <option id="Roy">Royale</option>
+                    </select>
+                </td>
+                <td><p>Quantité</p></td>
+                <td><input type="text" id="qu" name="qu"></td>
+            </tr>
+            <tr>
+                <td><p>Tél :</p></td>
+                <td><input type="text" id="tel" name="tel"></td>
+                <td><p>Mot de passe</p></td>
+                <td><input type="text" id="mdp" name="mdp"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td><input type="reset" value="Annuler"></td>
+                <td><input type="submit" value="Command" onclick="return verif2()"></td>
+            </tr>
+        </table>
+    </fieldset>
+</form>
+</body>
+</html>

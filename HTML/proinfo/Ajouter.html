@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="test.js"></script>
+</head>
+
+<body>
+    <form action="Ajouter.php" method="post" onsubmit="return verif1()">
+        <fieldset>
+            <legend><b>Ajouter Produit</b></legend>
+            <table>
+                <tr>
+                    <td><b>Nom</b></td>
+                    <td><input type="text" name="nom" id="nom"></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><b>Prix unitaire :</b></td>
+                    <td><input type="text" name="prix" id="prix"></td>
+                    <td><input type="submit" value="Ajouter"></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+<body>
+    <form action="ajout.php" method="post" onclick="return verif1()">
+        <fieldset>
+            <legend>Ajout d'un habit</legend>
+            <table>
+                <tr>
+                    <td>Catégorie</td>
+                    <td><select id="cat" name="cat">
+                        <option>Sélectionner une catégorie</option>
+                        <option value="1">Robe de soirée</option>
+                        <option value="2">Robe de mariée</option>
+                        <option value="3">Caftan</option>
+                        <option value="4">Costume</option>
+                        <option value="5">Jebba</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td>Description</td>
+                    <td><input type="text" id="des" name="des" ></td>
+                </tr>
+                <tr>
+                    <td>Taille</td>
+                    <td><input type="radio" id="s" name="ta" value="S">S
+                        <input type="radio" id="m" name="ta" value="M">M
+                        <input type="radio" id="l" name="ta" value="L">L
+                        <input type="radio" id="x" name="ta" value="X">XL</td>
+                </tr>
+                <tr>
+                    <td>Prix de location</td>
+                    <td><input type="text" id="prix" name="prix" >DT</td>
+                </tr>
+                <tr>
+                    <td><input type="reset" value="Annuler">
+                        <input type="submit" value="Ajouter"> </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
